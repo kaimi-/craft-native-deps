@@ -1,0 +1,4 @@
+# The sources are kept byte for byte: no line end conversion on any system.
+* -text
+/openssl/** linguist-vendored
+/gost-engine/** linguist-vendored

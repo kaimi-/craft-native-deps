@@ -1,0 +1,12 @@
+[package]
+name = "craft-native-deps"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Unmodified, pinned sources of the native libraries that Craft applications build and link statically"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/kaimi-/craft-native-deps"
+publish = false
+
+[lib]
+path = "src/lib.rs"
